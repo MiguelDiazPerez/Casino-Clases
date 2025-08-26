@@ -37,3 +37,4 @@ public static void mostrarResultado(int numero, char tipo, int monto, boolean
 acierto) {}
 public static void mostrarEstadisticas() {}
 }
+
